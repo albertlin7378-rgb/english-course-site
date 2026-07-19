@@ -1,0 +1,127 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #1e3a8a;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #1e3a8a;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: #3b82f6;
+    color: white;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #1e3a8a;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Sections */
+.section {
+    padding: 60px 40px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    border: 1px solid #1e3a8a;
+    border-radius: 8px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e3a8a;
+    color: white;
+}
+
+.category-title {
+    margin-top: 50px;
+    text-align: left;
+    font-size: 22px;
+    color: #1e3a8a;
+    border-left: 5px solid #3b82f6;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+.form-box {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    padding: 12px;
+    border: 1px solid #1e3a8a;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-box label {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.form-status {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #1e3a8a;
+    text-align: center;
+}
+
+.contact-info {
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    border: 1px solid #1e3a8a;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #1e3a8a;
+    font-size: 18px;
+}

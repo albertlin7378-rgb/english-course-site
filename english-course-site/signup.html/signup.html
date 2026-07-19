@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - English Course Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">English Course Center</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>Course Registration</h2>
+    <p class="center-text">Fill out the form below and our staff will contact you shortly.</p>
+
+    <form id="signupForm" class="form-box">
+
+        <label>Name *</label>
+        <input type="text" id="name" placeholder="Your full name">
+
+        <label>Email *</label>
+        <input type="email" id="email" placeholder="example@mail.com">
+
+        <label>Phone *</label>
+        <input type="text" id="phone" placeholder="09xx-xxx-xxx">
+
+        <label>Select Course *</label>
+        <select id="course">
+            <option value="">-- Please choose --</option>
+            <option>Beginner English</option>
+            <option>Intermediate English</option>
+            <option>Advanced English</option>
+            <option>Grammar</option>
+            <option>Conversation</option>
+            <option>Writing</option>
+            <option>Kids English</option>
+            <option>Teens English</option>
+            <option>Adults English</option>
+            <option>TOEFL</option>
+            <option>IELTS</option>
+            <option>GEPT</option>
+            <option>Business English</option>
+        </select>
+
+        <label>Message (optional)</label>
+        <textarea id="message" rows="4" placeholder="Any additional information"></textarea>
+
+        <button type="submit" class="cta-btn">Submit</button>
+
+        <p id="formStatus" class="form-status"></p>
+
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 English Course Center — All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
